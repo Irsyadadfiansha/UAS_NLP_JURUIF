@@ -3,23 +3,9 @@
 **JuruIF** adalah aplikasi web chatbot akademik berbasis **Retrieval-Augmented Generation (RAG)** yang dirancang khusus untuk membantu mahasiswa dan sivitas akademika Teknik Informatika dalam mencari informasi peraturan serta petunjuk teknis akademik secara cepat, akurat, dan dapat diverifikasi melalui sitasi halaman dokumen resmi.
 
 ---
-
-## 🎯 Tujuan Website
-
-Website **JuruIF** dibangun sebagai proyek **Ujian Akhir Semester (UAS) Natural Language Processing (NLP)** dengan tujuan utama:
-
-1. **Mempermudah Akses Informasi Akademik**
-   Mahasiswa sering kali perlu membaca beberapa dokumen pedoman akademik yang panjang (seperti *Pedoman Generative AI*, *Petunjuk Teknis Kerja Praktik*, *MBKM*, *Seminar Proposal*, *Tugas Akhir Skripsi*, dan *Tugas Akhir Artikel Ilmiah*) hanya untuk mencari satu aturan spesifik. JuruIF memungkinkan pencarian informasi melalui percakapan bahasa alami berbahasa Indonesia.
-2. **Menyajikan Jawaban yang Akurat dan Terverifikasi (Anti-Halusinasi)**
-   Dengan arsitektur RAG, setiap jawaban disusun berdasarkan potongan teks (*chunk*) dari dokumen resmi yang terindeks, dilengkapi rujukan **judul dokumen, nomor halaman, bagian/pasal, dan kutipan asli** yang tervalidasi langsung terhadap basis data.
-3. **Menangani Pertanyaan di Luar Cakupan (*Out-of-Scope*) Secara Jujur**
-   Menggunakan mekanisme pengaman dua lapis (*similarity threshold* pada vektor BGE-M3 dan validasi *structured output* oleh LLM) agar sistem menolak pertanyaan di luar dokumen pedoman akademik secara transparan alih-alih mengarang jawaban.
-4. **Mendukung Tata Kelola Pengetahuan & Evaluasi Model NLP**
-   Menyediakan Panel Administrator lengkap untuk mengunggah dan memperbarui dokumen PDF (termasuk dukungan OCR halaman pindaian), menginspeksi proses retrieval secara interaktif, serta mengevaluasi kualitas model RAG secara terukur (`Hit@k`, `Recall@k`, `MRR`, akurasi sitasi, *Out-of-Scope metrics*, *Faithfulness*, dan *Relevance*).
-
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Kategori | Teknologi | Peran dalam Sistem |
 | --- | --- | --- |
@@ -37,7 +23,7 @@ Website **JuruIF** dibangun sebagai proyek **Ujian Akhir Semester (UAS) Natural 
 
 ---
 
-## 🖥️ Tampilan Website & Fitur Antarmuka
+## Tampilan Website & Fitur Antarmuka
 
 Antarmuka JuruIF dirancang dengan gaya modern yang bersih, mendukung **Mode Gelap (Dark Mode)** dengan latar `#0D0F12` serta **Mode Terang (Light Mode)** `#FAFAFA` yang dipadukan aksen kuning khas `#FEF116`, tipografi *Plus Jakarta Sans* untuk keterbacaan teks, dan *JetBrains Mono* untuk angka metrik serta kode sitasi.
 
@@ -91,7 +77,7 @@ Dilindungi kontrol akses berbasis peran (*RBAC*) dengan sidebar navigasi khusus 
 
 ---
 
-## 🚀 Cara Menjalankan Projek
+## Cara Menjalankan Projek
 
 ### Prasyarat
 - **Docker** dan **Docker Compose** (direkomendasikan agar PostgreSQL `pgvector`, Tesseract OCR `ind`, dan seluruh dependensi langsung siap pakai).
@@ -225,10 +211,3 @@ npm run build
 
 ---
 
-## 🏁 Penutup
-
-Demikian dokumentasi proyek **JuruIF — Chatbot Pedoman Akademik Teknik Informatika Berbasis RAG** yang dikembangkan untuk memenuhi tugas **Ujian Akhir Semester (UAS) mata kuliah Natural Language Processing (NLP)**.
-
-Semoga aplikasi ini dapat memberikan manfaat nyata dalam mempermudah mahasiswa menemukan informasi pedoman akademik secara cepat dan terpercaya, sekaligus menjadi referensi implementasi sistem RAG *end-to-end* yang dilengkapi verifikasi sitasi, proteksi *out-of-scope*, manajemen dokumen, dan evaluasi model yang terukur.
-
-Kritik, saran, serta kontribusi pengembangan lebih lanjut sangat terbuka dan diharapkan agar JuruIF dapat terus disempurnakan di masa mendatang. Terima kasih!
