@@ -25,8 +25,6 @@
 
 ## Tampilan Website & Fitur Antarmuka
 
-Antarmuka JuruIF dirancang dengan gaya modern yang bersih, mendukung **Mode Gelap (Dark Mode)** dengan latar `#0D0F12` serta **Mode Terang (Light Mode)** `#FAFAFA` yang dipadukan aksen kuning khas `#FEF116`, tipografi *Plus Jakarta Sans* untuk keterbacaan teks, dan *JetBrains Mono* untuk angka metrik serta kode sitasi.
-
 ### 1. Halaman Utama Chatbot (`/`)
 - **Header Navigasi:** Menampilkan identitas **JuruIF**, lencana peran pengguna (*Mode Tamu*, *Mahasiswa*, atau *Admin*), tombol **Percakapan Baru**, pengalih **Dark/Light Mode**, serta tombol akses ke **Panel Admin** (khusus admin) dan **Masuk/Keluar**.
 - **Sidebar Riwayat Percakapan (Pengguna Terautentikasi):** Berada di sisi kiri (berubah menjadi *slide-over drawer* di layar mobile) untuk membuat percakapan baru, mencari riwayat percakapan, mengubah judul percakapan (*rename*), dan menghapus percakapan.
